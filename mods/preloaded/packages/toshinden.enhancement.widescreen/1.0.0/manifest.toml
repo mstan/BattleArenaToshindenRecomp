@@ -1,7 +1,7 @@
 format_version = 5
 id = "toshinden.enhancement.widescreen"
 version = "1.0.0"
-name = "Battle Arena Toshinden Widescreen"
+name = "Widescreen"
 author = "mstan"
 description = "Renders Battle Arena Toshinden with a wider 3D viewport, adaptive aspect support, and title-specific battle HUD/backdrop handling. Adaptive follows live resize from 4:3 through the runtime-supported 32:9 limit."
 resolver = "declarative"
@@ -32,7 +32,11 @@ label = "16:9"
 
 [[option.choice]]
 value = "adaptive"
-label = "Adaptive"
+label = "Fit to screen"
+
+[[option.choice]]
+value = "21:9"
+label = "21:9"
 
 [[plugin]]
 feature = "widescreen"
@@ -55,3 +59,8 @@ id = "toshinden.widescreen.final-ot"
 [[plugin]]
 feature = "widescreen"
 id = "toshinden.widescreen.backdrop-prim"
+
+[[plugin]]
+feature = "widescreen"
+id = "toshinden.widescreen.16-9"
+when = { aspect = "21:9" }
