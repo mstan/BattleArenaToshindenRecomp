@@ -34,5 +34,6 @@ payload_dir = "battlearenatoshindenrecomp"
 env_prefix = "BAT_RECOMP"
 
 [diagnostics]
+allow_hd_textures = true
 game_id = "SCUS-94200"
 package_id = "scus-94200.diagnostics"
