@@ -32,7 +32,7 @@ known_crc32 = [
 [recompiler]
 bios_config = "psxrecomp/bios/SCPH1001.toml"
 seeds = "seeds/ghidra_funcs.txt"
-out_dir = "generated"
+out_dir = "build/generated/game"
 strict = true
 mod_function_entry_funcs = ["0x80196874", "0x80197C70", "0x8017A0D4"]
 

@@ -1,0 +1,11 @@
+[title]
+executable = "BattleArenaToshinden_Recompiled"
+window_title = "Battle Arena Toshinden"
+lobby_url = "ws://netplay.retcomm.net:8765"
+cover = "launcher_assets/img/boxart.tga"
+icon = "assets/psxrecomp.ico"
+widescreen_mod = "toshinden.enhancement.widescreen"
+
+[build]
+netplay = true
+hook_globs = ["src/mods/*.c"]
